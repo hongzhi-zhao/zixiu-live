@@ -31,10 +31,10 @@ h1 small{display:block;font-size:12.5px;color:var(--sub);font-weight:400;margin-
 .lid{position:absolute;z-index:2;pointer-events:none;opacity:0;will-change:opacity;contain:layout paint}
 .lid svg{display:block;width:100%;height:100%;overflow:visible}
 .lid.r svg{transform:scaleX(-1)}
-.stage.face .lid{width:14.3%;height:12.3%}
-.stage.face .lid.l{left:29.8%;top:52%}.stage.face .lid.r{left:55.1%;top:52%}
-.stage.full .lid{width:7.2%;height:7.2%}
-.stage.full .lid.l{left:41.3%;top:31.3%}.stage.full .lid.r{left:52.6%;top:31.3%}
+.stage.face .lid{width:13.6%;height:12.1%}
+.stage.face .lid.l{left:30%;top:52.2%}.stage.face .lid.r{left:55.4%;top:52.2%}
+.stage.full .lid{width:6.9%;height:7%}
+.stage.full .lid.l{left:41%;top:30.2%}.stage.full .lid.r{left:52.3%;top:30.2%}
 .mouth{position:absolute;z-index:2;transform:translate(-50%,-50%);opacity:0;pointer-events:none;will-change:transform,opacity;contain:layout paint}
 .mouth svg{display:block;width:100%;height:100%}
 #fxCanvas{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;display:none}
@@ -42,8 +42,8 @@ h1 small{display:block;font-size:12.5px;color:var(--sub);font-weight:400;margin-
 body.smooth .card{box-shadow:none}
 body.smooth .stage{box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
 body.smooth .nameplate{background:rgba(18,8,43,.95)}
-.stage.face .mouth{left:50%;top:68.1%;width:11.3%;height:7.9%}
-.stage.full .mouth{left:50%;top:41.1%;width:7%;height:6.5%}
+.stage.face .mouth{left:50%;top:68.5%;width:11.3%;height:8.6%}
+.stage.full .mouth{left:50.4%;top:40.8%;width:7%;height:7.2%}
 .nameplate{position:absolute;left:12px;bottom:12px;z-index:3;background:rgba(18,8,43,.82);border:1px solid var(--line);border-radius:12px;padding:7px 12px}
 .nameplate b{font-size:17px;letter-spacing:.3em}
 .nameplate span{display:block;font-size:11.5px;color:var(--sub);margin-top:2px}
@@ -116,14 +116,14 @@ footer{margin-top:16px;font-size:12.5px;color:#8f7fc0;line-height:1.7;text-align
           <svg viewBox="0 0 120 84" focusable="false">
             <defs>
               <radialGradient id="mSkin" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#fdeadd" stop-opacity=".97"/>
-                <stop offset="55%" stop-color="#fce7d6" stop-opacity=".92"/>
-                <stop offset="82%" stop-color="#fbe3d2" stop-opacity=".45"/>
-                <stop offset="100%" stop-color="#fbe3d2" stop-opacity="0"/>
+                <stop offset="0%" stop-color="#eec9b2" stop-opacity=".95"/>
+                <stop offset="55%" stop-color="#e9c2ab" stop-opacity=".92"/>
+                <stop offset="82%" stop-color="#e2b79d" stop-opacity=".7"/>
+                <stop offset="100%" stop-color="#e3b69c" stop-opacity="0"/>
               </radialGradient>
               <linearGradient id="mLip" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#df8592"/><stop offset="45%" stop-color="#e8949c"/>
-                <stop offset="78%" stop-color="#efa8a2"/><stop offset="100%" stop-color="#f4b5ab"/>
+                <stop offset="0%" stop-color="#c46272"/><stop offset="45%" stop-color="#dd8690"/>
+                <stop offset="78%" stop-color="#e79a96"/><stop offset="100%" stop-color="#eda79e"/>
               </linearGradient>
               <linearGradient id="mCavity" x1="0" y1="0" x2="1" y2="0">
                 <stop offset="0%" stop-color="#84303f"/><stop offset="50%" stop-color="#a34a59"/>
@@ -134,7 +134,7 @@ footer{margin-top:16px;font-size:12.5px;color:#8f7fc0;line-height:1.7;text-align
                 <stop offset="100%" stop-color="#d67f8a"/>
               </radialGradient>
               <linearGradient id="mTeeth" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#fdf6ec"/><stop offset="100%" stop-color="#f1e2d0"/>
+                <stop offset="0%" stop-color="#f7e8d8"/><stop offset="100%" stop-color="#ecd9c4"/>
               </linearGradient>
               <radialGradient id="mShadow" cx="50%" cy="50%" r="50%">
                 <stop offset="0%" stop-color="#d99a86" stop-opacity=".38"/>
@@ -143,9 +143,9 @@ footer{margin-top:16px;font-size:12.5px;color:#8f7fc0;line-height:1.7;text-align
               <filter id="mSoft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="0.7"/></filter>
               <clipPath id="mClip"><path id="mClipPath" d=""/></clipPath>
             </defs>
-            <ellipse id="mSkinPatch" cx="60" cy="42" rx="47" ry="33" fill="url(#mSkin)"/>
+            <ellipse id="mSkinPatch" cx="60" cy="42" rx="49" ry="34" fill="url(#mSkin)"/>
             <ellipse id="mChinShadow" cx="60" cy="56" rx="30" ry="9" fill="url(#mShadow)"/>
-            <path id="mLips" fill="url(#mLip)" d=""/>
+            <path id="mLips" fill="url(#mLip)" filter="url(#mSoft)" d=""/>
             <path id="mCavityPath" fill="url(#mCavity)" filter="url(#mSoft)" d=""/>
             <g clip-path="url(#mClip)">
               <ellipse id="mInnerShadow" cx="60" cy="38" rx="30" ry="10" fill="#5d1f2b" opacity="0"/>
@@ -300,28 +300,29 @@ $("modeAuto").addEventListener("click",function(){setModePref("auto")});
 $("modeSmooth").addEventListener("click",function(){setModePref("smooth")});
 $("modeHd").addEventListener("click",function(){setModePref("hd")});
 /* ===== 眼皮（贴合眼形上眼皮，闭眼快睁眼慢） ===== */
-var lidSkins=[["#d0a98c","#e4c6ab","#eed2ba","#eec3ac"],["#d4ae93","#e8cab1","#f0d6bf","#f0c8b2"]];
+var lidSkins=[["#c3a08a","#cda892","#d8b49c","#dda495"],["#d8bda6","#e2c6ae","#eccdb4","#f0ccbf"]];
 var lids=[];
 stage.querySelectorAll(".lid").forEach(function(el,idx){
  var s=lidSkins[idx];
  el.innerHTML='<svg viewBox="0 0 100 86" preserveAspectRatio="none" focusable="false"><defs>'+
  '<linearGradient id="lidSkin'+idx+'" gradientUnits="userSpaceOnUse" x1="0" y1="-8" x2="0" y2="90">'+
- '<stop offset="0%" stop-color="'+s[0]+'" stop-opacity=".12"/><stop offset="14%" stop-color="'+s[0]+'" stop-opacity=".68"/><stop offset="32%" stop-color="'+s[1]+'"/><stop offset="62%" stop-color="'+s[2]+'"/><stop offset="88%" stop-color="'+s[3]+'"/><stop offset="96%" stop-color="'+s[3]+'" stop-opacity=".45"/><stop offset="100%" stop-color="'+s[3]+'" stop-opacity="0"/></linearGradient>'+
- '<linearGradient id="lidShade'+idx+'" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#be8c73" stop-opacity=".22"/><stop offset="28%" stop-color="#be8c73" stop-opacity="0"/><stop offset="72%" stop-color="#be8c73" stop-opacity="0"/><stop offset="100%" stop-color="#be8c73" stop-opacity=".22"/></linearGradient></defs>'+
+ '<stop offset="0%" stop-color="'+s[0]+'" stop-opacity=".2"/><stop offset="14%" stop-color="'+s[0]+'" stop-opacity=".88"/><stop offset="32%" stop-color="'+s[1]+'"/><stop offset="62%" stop-color="'+s[2]+'"/><stop offset="88%" stop-color="'+s[3]+'"/><stop offset="96%" stop-color="'+s[3]+'" stop-opacity=".75"/><stop offset="100%" stop-color="'+s[3]+'" stop-opacity="0"/></linearGradient>'+
+ '<radialGradient id="lidFeather'+idx+'" gradientUnits="userSpaceOnUse" cx="50" cy="44" r="62"><stop offset="0%" stop-color="#ffffff"/><stop offset="70%" stop-color="#ffffff"/><stop offset="88%" stop-color="#cccccc"/><stop offset="100%" stop-color="#000000"/></radialGradient><mask id="lidMask'+idx+'" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="86"><rect x="0" y="0" width="100" height="86" fill="url(#lidFeather'+idx+')"/></mask>'+
+  '<linearGradient id="lidShade'+idx+'" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#be8c73" stop-opacity=".22"/><stop offset="28%" stop-color="#be8c73" stop-opacity="0"/><stop offset="72%" stop-color="#be8c73" stop-opacity="0"/><stop offset="100%" stop-color="#be8c73" stop-opacity=".22"/></linearGradient></defs>'+
  '<path class="lid-shadow" fill="none" stroke="#96604a" stroke-width="3.4" stroke-linecap="round" d=""/>'+
  '<filter id="lidSoft'+idx+'" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.2"/></filter>'+
-  '<path class="lid-fill" fill="url(#lidSkin'+idx+')" filter="url(#lidSoft'+idx+')" d=""/><path class="lid-fill2" fill="url(#lidShade'+idx+')" d=""/>'+
+  '<path class="lid-fill" fill="url(#lidSkin'+idx+')" filter="url(#lidSoft'+idx+')" mask="url(#lidMask'+idx+')" d=""/><path class="lid-fill2" fill="url(#lidShade'+idx+')" mask="url(#lidMask'+idx+')" d=""/>'+
  '<path class="lid-crease" fill="none" stroke="#b98a72" stroke-width="1.15" stroke-linecap="round" d=""/>'+
- '<path class="lid-closed" fill="none" stroke="#4a2c22" stroke-width="2.5" stroke-linecap="round" d=""/>'+
- '<path class="lid-lower" fill="url(#lidSkin'+idx+')" filter="url(#lidSoft'+idx+')" d=""/>'+
-  '<path class="lid-lash" fill="#4a2c22" d=""/></svg>';
+ '<path class="lid-closed" fill="none" stroke="#3d241c" stroke-width="2.5" stroke-linecap="round" d=""/>'+
+ '<path class="lid-lower" fill="url(#lidSkin'+idx+')" filter="url(#lidSoft'+idx+')" mask="url(#lidMask'+idx+')" d=""/>'+
+  '<path class="lid-lash" fill="#3d241c" d=""/></svg>';
  lids.push({el:el,shadow:el.querySelector(".lid-shadow"),fill:el.querySelector(".lid-fill"),fill2:el.querySelector(".lid-fill2"),crease:el.querySelector(".lid-crease"),closed:el.querySelector(".lid-closed"),lash:el.querySelector(".lid-lash"),lower:el.querySelector(".lid-lower")});
 });
-function lidEdgePts(c){var pts=[];for(var i=0;i<=16;i++){var t=i/16,x=3.5+93*t;var f=Math.sqrt(Math.max(0,1-Math.pow((x-50)/46.5,2)));var yTop=44-37.4*f,yBot=44+37.4*f;var y=yTop+c*(yBot+1.5-yTop)+60*c*(1-c)*Math.pow(Math.sin(Math.PI*t),0.75);pts.push([x,y]);}return pts;}
-function lidCreasePts(){var pts=[];for(var i=0;i<=16;i++){var x=3.5+93*i/16;var f=Math.sqrt(Math.max(0,1-Math.pow((x-50)/46.5,2)));pts.push([x,44-37.4*f-3.5]);}return pts;}
+function lidEdgePts(c){var pts=[];for(var i=0;i<=20;i++){var t=i/20,x=5+90*t;var f=Math.sqrt(Math.max(0,1-Math.pow((x-50)/45.5,2)));var yTop=44-36.8*f,yBot=44+36.8*f;var base=yTop+c*(yBot+6.5-yTop);var g=Math.exp(-Math.pow((x-58)/30,2));var y=base+26*c*(1-c)*g;pts.push([x,y]);}return pts;}
+function lidCreasePts(){var pts=[];for(var i=0;i<=20;i++){var x=5+90*i/20;var f=Math.sqrt(Math.max(0,1-Math.pow((x-50)/45.5,2)));pts.push([x,44-36.8*f-3.2]);}return pts;}
 function lidPath(pts){return pts.map(function(p,i){return (i?"L":"M")+p[0].toFixed(1)+","+p[1].toFixed(1);}).join(" ");}
-var LID_CREASE_D=lidPath(lidCreasePts().slice(3,14));
-var LID_CLOSED_D=(function(){var pts=[];for(var i=0;i<=16;i++){var t=i/16;pts.push([3.5+93*t,45.5+24.5*Math.pow(Math.sin(Math.PI*t),0.8)]);}var d=lidPath(pts);[0.22,0.38,0.5,0.62,0.78].forEach(function(t){var x=3.5+93*t,y=45.5+24.5*Math.pow(Math.sin(Math.PI*t),0.8);d+=" M"+x.toFixed(1)+","+y.toFixed(1)+" L"+(x+(t-0.5)*4).toFixed(1)+","+(y+4.2).toFixed(1);});return d;})();
+var LID_CREASE_D=lidPath(lidCreasePts().slice(4,17));
+var LID_CLOSED_D=(function(){var pts=[];for(var i=0;i<=16;i++){var t=i/16;pts.push([5+90*t,52+27*Math.pow(Math.sin(Math.PI*t),0.8)]);}var d=lidPath(pts);[0.22,0.38,0.5,0.62,0.78].forEach(function(t){var x=5+90*t,y=52+27*Math.pow(Math.sin(Math.PI*t),0.8);d+=" M"+x.toFixed(1)+","+y.toFixed(1)+" L"+(x+(t-0.5)*4).toFixed(1)+","+(y+4.2).toFixed(1);});return d;})();
 lids.forEach(function(l){l.crease.setAttribute("d",LID_CREASE_D);l.closed.setAttribute("d",LID_CLOSED_D);});
 var spriteMode=false,fxDirty=true,curMouthO=0,curMouthW=0.9,curLidC=0;
 var lastLidKey="";
@@ -330,19 +331,19 @@ function lidFrame(c){
  var key=Math.round(c*20);
  if(lidCache[key])return lidCache[key];
  var edge=lidEdgePts(c),crease=lidCreasePts();
- var top=crease.map(function(p,i){return [p[0],p[1]-1-4*Math.sin(Math.PI*i/16)];});
+ var top=crease.map(function(p,i){return [p[0],p[1]-6-5*Math.sin(Math.PI*i/20)];});
  var fillD=lidPath(top.concat(edge.slice().reverse()))+" Z";
  var shadowD=lidPath(edge.map(function(p){return [p[0],p[1]+1.8];}));
- var band=edge.slice(1,16);
+ var band=edge.slice(1,20);
  var upper=band.map(function(p){return [p[0],p[1]-0.4];});
- var lower=band.map(function(p,i){var t=(i+1)/16;var thick=(1.1+2.0*Math.pow(Math.sin(Math.PI*t),0.6))*(0.8+0.45*c);return [p[0],p[1]+thick];}).reverse();
+ var lower=band.map(function(p,i){var t=(i+1)/20;var thick=(1.5+2.2*Math.pow(Math.sin(Math.PI*t),0.6))*(0.9+0.5*c);return [p[0],p[1]+thick];}).reverse();
  var lashD=lidPath(upper.concat(lower))+" Z";
  var fade=Math.min(1,c*10),closedA=Math.max(0,Math.min(1,(c-0.72)/0.28)),lashA=Math.min(1,c*4)*(1-Math.max(0,(c-0.78)/0.22));
  var lowTop=[],lowBot=[];
- for(var i2=1;i2<=15;i2++){var t2=i2/16,x2=3.5+93*t2;var f2=Math.sqrt(Math.max(0,1-Math.pow((x2-50)/46.5,2)));var yb=44+37.4*f2;lowTop.push([x2,yb-4.5-c*3.2]);lowBot.push([x2,yb+2.2]);}
+ for(var i2=1;i2<=19;i2++){var t2=i2/20,x2=5+90*t2;var f2=Math.sqrt(Math.max(0,1-Math.pow((x2-50)/45.5,2)));var yb=44+36.8*f2;lowTop.push([x2,yb-4.5-c*3.2]);lowBot.push([x2,yb+4.2]);}
  var lowerD=lidPath(lowTop.concat(lowBot.reverse()))+" Z";
  var fr={fillD:fillD,shadowD:shadowD,lashD:lashD,lowerD:lowerD,fade:fade.toFixed(3),
-  shadowO:(0.25*Math.min(1,c*4)*(1-Math.max(0,(c-0.8)/0.2))).toFixed(3),
+  shadowO:"0.000",
   creaseO:(0.18*fade).toFixed(3),closedO:(0.92*closedA).toFixed(3),lashO:(0.94*lashA).toFixed(3)};
  lidCache[key]=fr;return fr;
 }
@@ -357,7 +358,7 @@ function renderLids(c){
   l.shadow.setAttribute("d",fr.shadowD);l.shadow.setAttribute("opacity",fr.shadowO);
   l.crease.setAttribute("opacity",fr.creaseO);l.closed.setAttribute("opacity",fr.closedO);
   l.lash.setAttribute("d",fr.lashD);l.lash.setAttribute("opacity",fr.lashO);
-  if(l.lower){l.lower.setAttribute("d",fr.lowerD);l.lower.setAttribute("opacity",(0.85*parseFloat(fr.fade)).toFixed(3));}
+  if(l.lower){l.lower.setAttribute("d",fr.lowerD);l.lower.setAttribute("opacity",(0.7*parseFloat(fr.fade)).toFixed(3));}
  });
 }
 renderLids(0);
@@ -384,32 +385,32 @@ var mouthCache={};
 function mouthFrame(oe,w){
  var key=Math.round(oe*40)+"/"+Math.round(w*25);
  if(mouthCache[key])return mouthCache[key];
- var fade=clamp01(oe*5);
+ var fade=clamp01(oe*7);
  var cx=60,lineY=42;
  function f(n){return n.toFixed(1);}
- var hw=39*(0.86+0.16*w);
+ var hw=42*(0.86+0.16*w);
  var roundness=clamp01((0.9-w)/0.35);
  var chw=hw*(0.97-0.16*roundness)*(1-0.04*oe);
  var cornerY=lineY-1.8+oe*2.6;
  var upperTop=lineY-(7-1.6*oe);
  var cavityTop=lineY-oe*4.6;
  var cavityBot=lineY+oe*16;
- var lowerBot=cavityBot+(10.5-2*oe);
+ var lowerBot=cavityBot+(12-2*oe);
  var innerCornerY=cornerY+oe*1.6;
  var cavH=Math.max(0.7,cavityBot-cavityTop);
  var cavityD="M"+f(cx-chw)+","+f(innerCornerY)+" C"+f(cx-chw*0.58)+","+f(cavityTop)+" "+f(cx+chw*0.58)+","+f(cavityTop)+" "+f(cx+chw)+","+f(innerCornerY)+" C"+f(cx+chw*0.78)+","+f(cavityTop+cavH*0.72)+" "+f(cx+chw*0.38)+","+f(cavityBot)+" "+cx+","+f(cavityBot)+" C"+f(cx-chw*0.38)+","+f(cavityBot)+" "+f(cx-chw*0.78)+","+f(cavityTop+cavH*0.72)+" "+f(cx-chw)+","+f(innerCornerY)+" Z";
- var tw=chw*0.66,teethTop=cavityTop+0.7,teethH=Math.max(0,Math.min(4.6,(oe-0.3)*10));
+ var tw=chw*0.66,teethTop=cavityTop+0.7,teethH=Math.max(0,Math.min(3.8,(oe-0.3)*10));
  var fr={
   fade:fade.toFixed(3),
-  skinO:(clamp01(oe*3)*0.95).toFixed(3),skinCy:f(42+oe*2.5),skinRy:f(31+oe*3.5),skinRx:f(47+oe*2),
+  skinO:(clamp01(oe*4)*0.98).toFixed(3),skinCy:f(42+oe*3),skinRy:f(30.5+oe*3),skinRx:f(46.5+oe*2),
   chinCy:f(lowerBot+4.5),chinRx:f(hw*0.66),chinO:(oe*0.5).toFixed(3),
   lipsD:"M"+f(cx-hw)+","+f(cornerY)+" C"+f(cx-hw*0.74)+","+f(upperTop+1.2)+" "+f(cx-13)+","+f(upperTop-0.4)+" "+f(cx-6.5)+","+f(upperTop+0.7)+" Q"+cx+","+f(upperTop+2.1)+" "+f(cx+6.5)+","+f(upperTop+0.7)+" C"+f(cx+13)+","+f(upperTop-0.4)+" "+f(cx+hw*0.74)+","+f(upperTop+1.2)+" "+f(cx+hw)+","+f(cornerY)+" C"+f(cx+hw*0.8)+","+f(lowerBot-1.6)+" "+f(cx+hw*0.4)+","+f(lowerBot)+" "+cx+","+f(lowerBot)+" C"+f(cx-hw*0.4)+","+f(lowerBot)+" "+f(cx-hw*0.8)+","+f(lowerBot-1.6)+" "+f(cx-hw)+","+f(cornerY)+" Z",
   cavityD:cavityD,cavityO:clamp01(oe*6).toFixed(3),
   innerCy:f(cavityTop+2),innerRx:f(chw*0.72),innerRy:f(3+oe*4),innerO:Math.min(0.38,oe*0.5).toFixed(3),
   tongueCy:f(cavityBot-1.8),tongueRx:f(chw*0.5),tongueRy:f(2.4+oe*4),tongueO:Math.min(0.65,clamp01((oe-0.4)*2.6)).toFixed(3),
   teethD:"M"+f(cx-tw)+","+f(teethTop)+" L"+f(cx+tw)+","+f(teethTop)+" L"+f(cx+tw)+","+f(teethTop+teethH*0.5)+" Q"+f(cx+tw*0.5)+","+f(teethTop+teethH)+" "+cx+","+f(teethTop+teethH*0.9)+" Q"+f(cx-tw*0.5)+","+f(teethTop+teethH)+" "+f(cx-tw)+","+f(teethTop+teethH*0.5)+" Z",
-  teethO:Math.min(0.9,clamp01((oe-0.32)*2.8)).toFixed(3),
-  hlCy:f((cavityBot+lowerBot)/2+0.6),hlRx:f(hw*0.34),hlRy:f(2.2+oe*1.2),hlO:(0.22*fade).toFixed(3),
+  teethO:Math.min(0.75,clamp01((oe-0.32)*2.8)).toFixed(3),
+  hlCy:f((cavityBot+lowerBot)/2+0.6),hlRx:f(hw*0.34),hlRy:f(1.6+oe*0.8),hlO:(0.15*fade).toFixed(3),
   lowerEdgeD:"M"+f(cx-chw*0.9)+","+f(cavityTop+cavH*0.55)+" Q"+cx+","+f(cavityBot+1.2)+" "+f(cx+chw*0.9)+","+f(cavityTop+cavH*0.55),
   lowerEdgeO:(clamp01((oe-0.15)*2)*0.55).toFixed(3),
   seamD:"M"+f(cx-hw*0.96)+","+f(cornerY)+" Q"+cx+","+f(lineY+1.6+oe*2.2)+" "+f(cx+hw*0.96)+","+f(cornerY),
@@ -469,8 +470,8 @@ function drawFx(){
  if(curLidC>0.02){
   var li=nearestIdx(LID_SPRITE_CS,curLidC);
   fxCtx.globalAlpha=parseFloat(lidFrame(curLidC).fade);
-  var lw=(face?0.143:0.072)*W,lh=(face?0.123:0.072)*H;
-  var lx1=(face?0.298:0.413)*W,lx2=(face?0.551:0.526)*W,ly=(face?0.52:0.313)*H;
+  var lw=(face?0.136:0.069)*W,lh=(face?0.121:0.07)*H;
+  var lx1=(face?0.3:0.41)*W,lx2=(face?0.554:0.523)*W,ly=(face?0.522:0.302)*H;
   if(lidSpritesL[li])fxCtx.drawImage(lidSpritesL[li],lx1,ly,lw,lh);
   if(lidSpritesR[li]){fxCtx.save();fxCtx.translate(lx2+lw,ly);fxCtx.scale(-1,1);fxCtx.drawImage(lidSpritesR[li],0,0,lw,lh);fxCtx.restore();}
   fxCtx.globalAlpha=1;
@@ -481,10 +482,10 @@ function drawFx(){
   var spr=mouthSprites[oi*4+wi];
   if(spr){
    fxCtx.globalAlpha=parseFloat(mouthFrame(oe,curMouthW).fade);
-   var bw=(face?0.113:0.07)*W,bh=(face?0.079:0.065)*H;
-   var cxp=0.5*W,cyp=(face?0.681:0.411)*H;
+   var bw=(face?0.113:0.07)*W,bh=(face?0.086:0.072)*H;
+   var cxp=(face?0.5:0.504)*W,cyp=(face?0.685:0.408)*H;
    var sx=0.98+(curMouthW-0.9)*0.12;
-   var sy=(0.96+oe*0.09)*Math.max(0.8,Math.min(1.25,oe/MOUTH_SPRITE_OPENS[oi]));
+   var sy=(0.96+oe*0.09)*Math.max(0.92,Math.min(1.2,oe/MOUTH_SPRITE_OPENS[oi]));
    var dw=bw*sx,dh=bh*sy;
    fxCtx.drawImage(spr,cxp-dw/2,cyp-dh/2,dw,dh);
    fxCtx.globalAlpha=1;
